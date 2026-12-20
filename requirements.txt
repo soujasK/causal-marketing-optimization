@@ -1,0 +1,11 @@
+# Dependencies for notebooks/causal_marketing_final.ipynb
+# (versions it was verified with in parentheses)
+numpy>=1.24          # (2.4.6)
+pandas>=2.0          # (2.3.3)
+scipy>=1.10          # (1.17.1)
+scikit-learn>=1.3    # (1.7.2)
+matplotlib>=3.7      # (3.11.2)
+duckdb>=1.0          # (2.0.0)  - aggregates the 4.4 GB purchases.csv
+pyarrow>=12          # (21.0.0) - parquet feature cache
+jupyter>=1.0
+ipykernel>=6.0

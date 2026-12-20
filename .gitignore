@@ -1,0 +1,13 @@
+# Data (download from the RetailHero competition page)
+data/raw/*
+data/processed/*
+!data/processed/.gitkeep
+*.duckdb
+duckdb_tmp/
+catboost_info/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
